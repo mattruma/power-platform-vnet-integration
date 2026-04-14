@@ -1,8 +1,8 @@
-# Power Platform VNET Integration - Quick Start Guide
+# Power Platform VNET Integration
 
-This folder contains everything you need to set up Virtual Network Integration for Power Platform.
+This repository contains everything you need to set up Virtual Network Integration for Power Platform.
 
-## 📁 Files in This Package
+## 📁 Files in This Repository
 
 ### Main Script
 - **`Setup-PowerPlatformVNETIntegration.ps1`** - The main automation script that sets up VNET integration
